@@ -1,23 +1,3 @@
-Dependencia que utiliza el prototype 1.1
-solo que falle algo
-cd amisalud
-npm install lucide-react
-npm install -D tailwindcss@3.4.0 postcss autoprefixer
-npx tailwindcss init -p
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
